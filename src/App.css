@@ -2,6 +2,7 @@
   padding: 0;
   margin: 0;
   box-sizing: border-box;
+  background-color: rgb(252, 252, 252);
 }
 
 .Heading {
@@ -25,7 +26,7 @@
 }
 
 .Chg_q_btn:hover {
-  transform: scale(1.001);
+  transform: scale(1.0001);
   border: 1px solid rgb(0, 158, 220);
   background-color: white;
   color: rgb(47, 47, 47);
@@ -48,3 +49,46 @@
   border-top-right-radius: 1rem;
   border-bottom-right-radius: 1rem;
 }
+
+/* * {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.main_body {
+  width: 100%;
+  height: 100vh;
+  background: aqua;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.todo_container {
+  width: 50%;
+  height: 60%;
+  border-radius: 10px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.input_container {
+  width: 80%;
+  height: 20%;
+  display: flex;
+
+  align-items: center;
+}
+.input_container input {
+  width: 80%;
+  height: 50px;
+}
+.input_container button {
+  width: 20%;
+  height: 50px;
+  background-color: blue;
+  color: white;
+} */
